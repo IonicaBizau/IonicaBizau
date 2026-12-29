@@ -1,0 +1,137 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Ionică Bizău",
+    "email": "contact@ionicabizau.net",
+    "description": "I am an independent developer in Romania, and I have been publishing open source JavaScript packages on npm since 2013 under the handle IonicaBizau. My most used work is a family of six small MIT-licensed packages that parse Git URLs: git-url-parse, git-up, parse-url, parse-path, is-ssh and protocols. Each was downloaded about 6 million times or more from npm in the week of 22-28 December 2026. Most people who depend on them never install them directly: they arrive through tools such as Lerna, Renovate, release-it and Backstage. I maintain them alongside paid client work. Funding would let me set aside regular time for security, testing and support of the versions that these tools rely on.",
+    "webpageUrl": {
+      "url": "https://github.com/IonicaBizau"
+    }
+  },
+  "projects": [
+    {
+      "guid": "git-url-parse",
+      "name": "git-url-parse",
+      "description": "git-url-parse turns any Git repository URL into structured data: provider, owner, repository name, branch, file path and protocol. It also converts between SSH and HTTPS forms. It handles GitHub, GitLab, Bitbucket (cloud and server), Azure DevOps and self-hosted servers.\n\nDeveloper tools need this whenever they read a Git remote, link to a commit, open a pull request or publish a release. The current releases of Lerna, Renovate, release-it and Backstage's integration package all depend on it. npm counted 6,066,621 downloads in the week of 22-28 December 2026.\n\nIt has been on npm since 2015. It is built on five smaller packages that I also maintain and that are listed here: git-up, parse-url, parse-path, is-ssh and protocols. A bug or vulnerability in any of them reaches every tool above, so I maintain and fund them as one project.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/git-url-parse"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/git-url-parse"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["git", "url-parser", "developer-tools", "javascript", "nodejs", "library", "npm"]
+    },
+    {
+      "guid": "parse-url",
+      "name": "parse-url",
+      "description": "parse-url is a URL parser that also understands Git URLs, including the scp-like SSH form (git@host:owner/repo.git) that the standard URL API does not accept. It is the layer where untrusted input is first interpreted, so it is the most security-sensitive package of the family. On npm since 2013, with 6,417,516 downloads in the week of 22-28 December 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/parse-url"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/parse-url"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["url", "url-parser", "git", "security", "javascript", "nodejs", "library"]
+    },
+    {
+      "guid": "git-up",
+      "name": "git-up",
+      "description": "git-up is the low-level Git URL parser underneath git-url-parse. It works out the protocol, the user and the access token in a Git URL. 5,970,917 npm downloads in the week of 22-28 December 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/git-up"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/git-up"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["git", "url-parser", "javascript", "nodejs", "library"]
+    },
+    {
+      "guid": "parse-path",
+      "name": "parse-path",
+      "description": "parse-path parses local paths and SSH, Git and web URLs into one common structure. parse-url is built on it. 6,388,412 npm downloads in the week of 22-28 December 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/parse-path"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/parse-path"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["path", "url-parser", "javascript", "nodejs", "library"]
+    },
+    {
+      "guid": "is-ssh",
+      "name": "is-ssh",
+      "description": "is-ssh checks whether a given value is an SSH URL. git-up uses it to tell SSH remotes from web ones. 5,962,185 npm downloads in the week of 22-28 December 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/is-ssh"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/is-ssh"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["ssh", "git", "javascript", "nodejs", "library"]
+    },
+    {
+      "guid": "protocols",
+      "name": "protocols",
+      "description": "protocols extracts the protocol or protocols from a URL, including combined ones such as git+ssh. It is the base of the family and has no dependencies of its own. 6,850,814 npm downloads in the week of 22-28 December 2026.",
+      "webpageUrl": {
+        "url": "https://github.com/IonicaBizau/protocols"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/IonicaBizau/protocols"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["protocols", "url", "javascript", "nodejs", "library"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "description": "International bank transfer to my registered business in Romania. Preferred for grants. Please email me for the account details and tax documents."
+      },
+      {
+        "guid": "github-sponsors",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/IonicaBizau",
+        "description": "One-time or monthly sponsorship through GitHub."
+      },
+      {
+        "guid": "buy-me-a-coffee",
+        "type": "payment-provider",
+        "address": "https://www.buymeacoffee.com/H96WwChMy",
+        "description": "Small one-time contributions."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "git-url-maintenance",
+        "status": "active",
+        "name": "One year of security and maintenance for the Git URL packages",
+        "description": "Covers all six packages: (1) security: fuzz testing of the parsers, a private reporting policy in every repository, prompt fixes; (2) automated tests on supported Node.js versions, which five of the six lack today; (3) security fixes backported to the older major versions that tools like Lerna and Backstage still use; (4) TypeScript types for is-ssh and protocols; (5) regular time for issues, pull requests and new Git host formats.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank-transfer"]
+      },
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support in any amount",
+        "description": "Contributions of any size go towards the time I spend maintaining these packages.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["github-sponsors", "buy-me-a-coffee", "bank-transfer"]
+      }
+    ]
+  }
+}
